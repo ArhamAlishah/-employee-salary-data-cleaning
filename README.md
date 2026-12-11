@@ -44,7 +44,7 @@ Real-world spreadsheets are often full of duplicates, inconsistent labels, text 
 - Rows before cleaning: **67**
 - Duplicate rows removed: **7**
 - Rows after cleaning: **60**
-- Salaries imputed with the median: *(add your number here)*
+- Salaries imputed with the median: *(116500)*
 - Departments after standardising: **6 clean categories plus Unassigned**
 
 ## Assumptions and limitations
